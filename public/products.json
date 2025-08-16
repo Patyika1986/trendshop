@@ -1,0 +1,102 @@
+[
+  {
+    "id": "wireless-key-finder",
+    "title": "Wireless Key Finder (Bluetooth)",
+    "price": 24.99,
+    "category": "Technik",
+    "description": "Kleiner Bluetooth‑Tracker für Schlüssel & Wallet – App‑basiert, Batterielaufzeit bis 1 Jahr.",
+    "image": "https://images.unsplash.com/photo-1609921141837-3d6309b0b9b5?q=80&w=1200&auto=format&fit=crop",
+    "rating": 4.5,
+    "tags": ["tracker","gadget"]
+  },
+  {
+    "id": "rgb-led-strip",
+    "title": "RGB LED‑Strip (3m, USB)",
+    "price": 19.9,
+    "category": "Technik",
+    "description": "Flexibler RGB‑Lichtstreifen mit USB – ideal für Schreibtisch, TV‑Backlight oder Gaming‑Setup.",
+    "image": "https://images.unsplash.com/photo-1527772218088-31f0d4bf5736?q=80&w=1200&auto=format&fit=crop",
+    "rating": 4.6,
+    "tags": ["rgb","licht"]
+  },
+  {
+    "id": "acne-patches",
+    "title": "Hydrokolloid Acne Patches (72 Stk)",
+    "price": 12.5,
+    "category": "Beauty",
+    "description": "Transparente Pickel‑Patches – über Nacht anwenden, sanft & effektiv.",
+    "image": "https://images.unsplash.com/photo-1604909052743-44b8cf6b2517?q=80&w=1200&auto=format&fit=crop",
+    "rating": 4.7,
+    "tags": ["skincare","patches"]
+  },
+  {
+    "id": "bakuchiol-serum",
+    "title": "Bakuchiol Serum (30 ml)",
+    "price": 17.9,
+    "category": "Beauty",
+    "description": "Pflanzliche Retinol‑Alternative – glättet & verfeinert das Hautbild.",
+    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aaef2?q=80&w=1200&auto=format&fit=crop",
+    "rating": 4.4,
+    "tags": ["serum","bakuchiol"]
+  },
+  {
+    "id": "niacinamide-lotion",
+    "title": "Niacinamide Body Lotion (200 ml)",
+    "price": 14.9,
+    "category": "Beauty",
+    "description": "Feuchtigkeitsspendende Bodylotion mit 5% Niacinamid für ebenmäßige Haut.",
+    "image": "https://images.unsplash.com/photo-1604335399105-a0f43854e6f5?q=80&w=1200&auto=format&fit=crop",
+    "rating": 4.5,
+    "tags": ["niacinamide","pflege"]
+  },
+  {
+    "id": "resistance-bands",
+    "title": "Widerstandsband‑Set (5 Stärken)",
+    "price": 16.99,
+    "category": "Fitness",
+    "description": "Vielseitige Trainingsbänder – Home‑Workout & Mobility.",
+    "image": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?q=80&w=1200&auto=format&fit=crop",
+    "rating": 4.6,
+    "tags": ["training","bands"]
+  },
+  {
+    "id": "massage-ball",
+    "title": "Massageball (8 cm)",
+    "price": 8.99,
+    "category": "Fitness",
+    "description": "Gezielte Triggerpunkt‑Massage für Nacken, Rücken & Füße.",
+    "image": "https://images.unsplash.com/photo-1549060279-7e168f61d1d9?q=80&w=1200&auto=format&fit=crop",
+    "rating": 4.3,
+    "tags": ["massage","faszie"]
+  },
+  {
+    "id": "mini-humidifier",
+    "title": "Mini‑Luftbefeuchter (USB, LED)",
+    "price": 21.5,
+    "category": "Haushalt",
+    "description": "Leiser USB‑Humidifier mit Nachtlicht – ideal fürs Schlafzimmer oder Büro.",
+    "image": "https://images.unsplash.com/photo-1612198182469-b243db0c6df1?q=80&w=1200&auto=format&fit=crop",
+    "rating": 4.2,
+    "tags": ["air","humidifier"]
+  },
+  {
+    "id": "pet-led-toy",
+    "title": "Katzenspielzeug mit LED",
+    "price": 9.99,
+    "category": "Haustier",
+    "description": "Interaktives LED‑Spielzeug – sorgt für Bewegung & Spaß.",
+    "image": "https://images.unsplash.com/photo-1583338917451-face2751d7c5?q=80&w=1200&auto=format&fit=crop",
+    "rating": 4.1,
+    "tags": ["katze","spielzeug"]
+  },
+  {
+    "id": "dog-bandana",
+    "title": "Hundebandana – versch. Designs",
+    "price": 7.5,
+    "category": "Haustier",
+    "description": "Weiches Bandana für Hunde – stylisch & waschbar.",
+    "image": "https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?q=80&w=1200&auto=format&fit=crop",
+    "rating": 4.4,
+    "tags": ["hund","accessoire"]
+  }
+]

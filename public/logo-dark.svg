@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="40" viewBox="0 0 180 40">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="40" height="40" rx="10" fill="url(#g)"/>
+  <g stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(4,4)">
+    <path d="M6 12a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4z"/>
+    <path d="M10 12c0-4 3-7 8-7s8 3 8 7"/>
+    <path d="M9 19l6 6 11-11"/>
+  </g>
+  <text x="52" y="26" font-family="Inter, ui-sans-serif, system-ui, 'Segoe UI', Roboto" font-size="18" font-weight="800" fill="#ffffff" letter-spacing=".2px">Trend‑Shop</text>
+</svg>
